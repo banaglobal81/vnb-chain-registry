@@ -1,0 +1,58 @@
+{
+  "chain": "VNB",
+  "chainId": 1447969364,
+  "explorers": [
+    {
+      "name": "VSCScan",
+      "standard": "EIP3091",
+      "url": "https://testnet.vscscan.com"
+    }
+  ],
+  "faucets": [
+    "https://faucet.testnet.vnbchain.com"
+  ],
+  "genesisHash": "0xb8b2a8de51f26c6d86f5ad8ba4a7129ebc1dceaa638236ca6bfac86ce8be951e",
+  "genesisHistory": [
+    {
+      "genesisHash": "0x20d6e985e384f885cd6fbaa228e514b46d583b8e8995f6944addaa47c00251f3",
+      "until": "2026-12-13"
+    },
+    {
+      "genesisHash": "0xad0447230a3914daa7d0bd2c74c96c3f826db19f93af32be698aa8668ad4e93b",
+      "until": "2026-12-12"
+    },
+    {
+      "genesisHash": "0xe2a62daff3b35f70ff68d14f133fe0ad64709d81a38188a3cb64caf0e91c1cd8",
+      "until": "2026-12-12"
+    },
+    {
+      "genesisHash": "0x6f20033fc75bb017b3b55e09b41900bbac8cda029f5e1dd91cdfc20768a98bf5",
+      "until": "2026-12-12"
+    },
+    {
+      "genesisHash": "0xfd5ccc30022ec93a487e1b8b47258758adc56a71be3bf58e1d924719e99f2a4d",
+      "until": "2026-12-12"
+    },
+    {
+      "genesisHash": "0x35705d8201d1d665b150c03a983ceda91f435beb6aead675b4716fe1cf1e5608",
+      "until": "2026-12-17"
+    }
+  ],
+  "infoURL": "https://vnbchain.com",
+  "kind": "testnet",
+  "name": "VNB Testnet",
+  "nativeCurrency": {
+    "decimals": 18,
+    "name": "VNB",
+    "symbol": "VNB"
+  },
+  "networkId": 1447969364,
+  "owners": [
+    "vnb-chain-maintainers"
+  ],
+  "rpc": [
+    "https://rpc.testnet.vnbchain.com"
+  ],
+  "shortName": "vnb-testnet",
+  "status": "active"
+}

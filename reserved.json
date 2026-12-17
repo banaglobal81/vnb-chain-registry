@@ -1,0 +1,8 @@
+[
+  {"chainId": 1, "reason": "vnb-mainnet", "note": "VNB mainnet (ADR-0057); the chains/vnb-1.json entry is created only at the mainnet gate (M-3)"},
+  {"chainId": 7050, "reason": "internal", "note": "VNB devnet"},
+  {"chainId": 7054, "reason": "internal", "note": "VNB KC-4 key-ceremony drill network"},
+  {"chainId": 7319461, "reason": "retired", "note": "T0 testnet (ADR-0019), never to be reused"},
+  {"chainId": 7319462, "reason": "retired", "note": "first PQ testnet, never to be reused"},
+  {"chainId": 7319470, "reason": "retired", "note": "PQ testnet before the ADR-0058 re-genesis, never to be reused"}
+]
