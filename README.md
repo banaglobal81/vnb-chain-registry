@@ -14,3 +14,4 @@ Public registry of chain IDs and chain metadata. Anyone can register a chain by 
   guarantee (a registered chain is not an endorsement).
 
 Releases are tags `r-<UTC date>-<n>` on `main`. The signer accepts only tags reachable from `main`.
+
